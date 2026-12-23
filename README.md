@@ -1,2 +1,3 @@
 # calculus-file
-this file contains important integration techniques. It also has complete description of that techqniues.
+this file contains important integration techniques. It also has complete description of that techniques.
+this is the one of the best files for preparation
